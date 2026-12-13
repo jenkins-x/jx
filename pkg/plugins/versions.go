@@ -10,7 +10,7 @@ const (
 	AdminVersion = "0.3.39"
 
 	// ApplicationVersion the version of the jx application plugin
-	ApplicationVersion = "0.3.15"
+	ApplicationVersion = "0.3.16"
 
 	// ChangelogVersion the version of the jx changelog plugin
 	ChangelogVersion = "0.10.33"
