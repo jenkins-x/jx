@@ -13,7 +13,7 @@ const (
 	ApplicationVersion = "0.3.15"
 
 	// ChangelogVersion the version of the jx changelog plugin
-	ChangelogVersion = "0.10.33"
+	ChangelogVersion = "0.10.34"
 
 	// GitOpsVersion the version of the jx gitops plugin
 	GitOpsVersion = "1.4.26"
