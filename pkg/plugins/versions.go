@@ -40,7 +40,7 @@ const (
 	TestVersion = "0.4.17"
 
 	// VerifyVersion the version of the jx verify plugin
-	VerifyVersion = "0.3.21"
+	VerifyVersion = "0.3.23"
 )
 
 var (
