@@ -25,7 +25,7 @@ const (
 	PipelineVersion = "0.7.57"
 
 	// PreviewVersion the version of the jx preview plugin
-	PreviewVersion = "0.7.36"
+	PreviewVersion = "0.7.40"
 
 	// ProjectVersion the version of the jx project plugin
 	ProjectVersion = "0.2.97"
